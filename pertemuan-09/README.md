@@ -1,3 +1,7 @@
+Nama : Maria Fitriana Menge
+Nim : 250403010017
+
+
 ## Dokumentasi tugas 1
 ![Hasil Tugas 1](screenshot/hasil_tugas_1.png)
 
