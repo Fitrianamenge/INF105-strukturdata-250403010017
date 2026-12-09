@@ -25,7 +25,9 @@ Pada penghitungan ukuran folder, semua ukuran berkas dan subfolder harus dihitun
 Pada penghapusan direktori, seluruh isi folder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
 
 
+## Dokumentasi tugas 3
 
+![Hasil Tugas 3](screenshot/hasil_tugas_3.png)
 
 ## Jawaban Analisis 3
 
