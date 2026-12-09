@@ -1,0 +1,13 @@
+
+
+
+## Jawaban: Analisis 1
+
+Berdasarkan struktur Binary Tree yang telah dibuat, pohon tersebut termasuk kategori Complete Binary Tree.
+
+Alasan teknisnya adalah:
+1. Full Binary Tree: Tidak termasuk Full Binary Tree karena setiap simpul harus memiliki 0 atau 2 anak. Pada pohon tersebut, simpul C hanya memiliki satu anak, yaitu F.
+2. Complete Binary Tree: Termasuk Complete Binary Tree karena semua level sebelum level terakhir terisi penuh. Pada level terakhir, simpul D, E, dan F menempati posisi dari kiri ke kanan tanpa ada posisi kosong yang mendahului simpul yang terisi.
+3. Perfect Binary Tree: Tidak termasuk Perfect Binary Tree karena tidak semua simpul internal memiliki dua anak dan semua daun tidak berada pada level yang sama.
+4. Skewed Binary Tree: Tidak termasuk Skewed Binary Tree karena pohon memiliki percabangan ke kiri dan kanan, bukan hanya satu arah.
+Jadi, berdasarkan susunan simpulnya, pohon tersebut termasuk **Complete Binary Tree**.
