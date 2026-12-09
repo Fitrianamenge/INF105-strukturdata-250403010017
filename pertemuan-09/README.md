@@ -23,3 +23,32 @@ Algoritma penghitungan ukuran total folder dan penghapusan direktori wajib mengg
 Pada penghitungan ukuran folder, semua ukuran berkas dan subfolder harus dihitung terlebih dahulu sebelum dijumlahkan ke folder utama.
 
 Pada penghapusan direktori, seluruh isi folder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
+
+
+
+
+## Jawaban Analisis 3
+
+Tidak selalu. Binary Tree tidak dapat direkonstruksi secara unik hanya menggunakan Pre-Order dan Post-Order karena bisa terdapat dua bentuk pohon yang berbeda tetapi memiliki hasil traversal yang sama.
+
+Contohnya:
+
+Pohon Pertama:
+
+    A
+   /
+  B
+
+Pohon Kedua:
+
+  A
+   \
+    B
+
+Kedua pohon tersebut memiliki hasil traversal yang sama:
+
+Pre-Order: ['A', 'B']
+
+Post-Order: ['B', 'A']
+
+Walaupun bentuk kedua pohon berbeda, urutan Pre-Order dan Post-Order tetap sama.
