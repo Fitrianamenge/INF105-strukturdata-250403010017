@@ -11,3 +11,15 @@ Alasan teknisnya adalah:
 3. Perfect Binary Tree: Tidak termasuk Perfect Binary Tree karena tidak semua simpul internal memiliki dua anak dan semua daun tidak berada pada level yang sama.
 4. Skewed Binary Tree: Tidak termasuk Skewed Binary Tree karena pohon memiliki percabangan ke kiri dan kanan, bukan hanya satu arah.
 Jadi, berdasarkan susunan simpulnya, pohon tersebut termasuk **Complete Binary Tree**.
+
+
+## dokumentasi tugas 2
+
+![Hasil Running Tugas 2](screenshot/hasil_tugas_2.png)
+
+## Jawaban Analisis 2
+Algoritma penghitungan ukuran total folder dan penghapusan direktori wajib menggunakan Post-Order Traversal (LRN) karena proses dilakukan dari folder anak terlebih dahulu, kemudian folder induk.
+
+Pada penghitungan ukuran folder, semua ukuran berkas dan subfolder harus dihitung terlebih dahulu sebelum dijumlahkan ke folder utama.
+
+Pada penghapusan direktori, seluruh isi folder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
