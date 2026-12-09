@@ -4,65 +4,91 @@ import unittest
 from praktikum_09 import (
     BinaryTree,
     TreeNode,
-    level_order,
-    reconstruct_tree,
+    build_tree_from_traversal,
+    calculate_total_size
 )
 
 
 class TestBinaryTree(unittest.TestCase):
 
     def setUp(self):
-        self.tree = BinaryTree("A")
-        self.tree.root.left = TreeNode("B")
-        self.tree.root.right = TreeNode("C")
-        self.tree.root.left.left = TreeNode("D")
-        self.tree.root.left.right = TreeNode("E")
-        self.tree.root.right.right = TreeNode("F")
+        # Membuat Binary Tree untuk pengujian
+        self.tree = BinaryTree('A')
 
-    def test_get_height(self):
-        self.assertEqual(self.tree.get_height(self.tree.root), 2)
+        self.tree.root.left = TreeNode('B')
+        self.tree.root.right = TreeNode('C')
+        self.tree.root.left.left = TreeNode('D')
+        self.tree.root.left.right = TreeNode('E')
+        self.tree.root.right.right = TreeNode('F')
 
-    def test_count_nodes(self):
-        self.assertEqual(self.tree.count_nodes(self.tree.root), 6)
-
-    def test_count_leaves(self):
-        self.assertEqual(self.tree.count_leaves(self.tree.root), 3)
-
-    def test_preorder(self):
+    # TUGAS 1: Menguji properti pohon
+    def test_structural_properties(self):
         self.assertEqual(
-            self.tree.preorder(self.tree.root),
-            ["A", "B", "D", "E", "C", "F"]
+            self.tree.get_height(self.tree.root), 2
         )
 
-    def test_inorder(self):
         self.assertEqual(
-            self.tree.inorder(self.tree.root),
-            ["D", "B", "E", "A", "C", "F"]
+            self.tree.count_nodes(self.tree.root), 6
         )
 
-    def test_postorder(self):
         self.assertEqual(
-            self.tree.postorder(self.tree.root),
-            ["D", "E", "B", "F", "C", "A"]
+            self.tree.count_leaves(self.tree.root), 3
         )
 
-    def test_level_order(self):
+    # TUGAS 2: Menguji DFS
+    def test_dfs_traversals(self):
         self.assertEqual(
-            level_order(self.tree.root),
-            ["A", "B", "C", "D", "E", "F"]
+            self.tree.preorder_traversal(self.tree.root),
+            ['A', 'B', 'D', 'E', 'C', 'F']
         )
 
-    def test_reconstruct_tree(self):
-        preorder = ["A", "B", "D", "E", "C", "F"]
-        inorder = ["D", "B", "E", "A", "C", "F"]
-
-        root = reconstruct_tree(preorder, inorder)
-
         self.assertEqual(
-            self.tree.postorder(root),
-            ["D", "E", "B", "F", "C", "A"]
+            self.tree.inorder_traversal(self.tree.root),
+            ['D', 'B', 'E', 'A', 'C', 'F']
         )
 
+        self.assertEqual(
+            self.tree.postorder_traversal(self.tree.root),
+            ['D', 'E', 'B', 'F', 'C', 'A']
+        )
 
-if __name__ == "__main__":
-    unittest.main(verbosity=2)
+    # TUGAS 3: Menguji BFS
+    def test_bfs_traversal(self):
+        self.assertEqual(
+            self.tree.level_order_traversal(),
+            ['A', 'B', 'C', 'D', 'E', 'F']
+        )
+
+    # TUGAS 3: Menguji rekonstruksi pohon
+    def test_tree_reconstruction(self):
+        reconstructed_root = build_tree_from_traversal(
+            ['A', 'B', 'D', 'E', 'C', 'F'],
+            ['D', 'B', 'E', 'A', 'C', 'F']
+        )
+
+        temp_tree = BinaryTree()
+        temp_tree.root = reconstructed_root
+
+        self.assertEqual(
+            temp_tree.postorder_traversal(temp_tree.root),
+            ['D', 'E', 'B', 'F', 'C', 'A']
+        )
+
+    # TUGAS 2: Menguji ukuran direktori
+    def test_calculate_total_size(self):
+        root = TreeNode(0)
+        dokumen = TreeNode(0)
+        media = TreeNode(0)
+
+        root.left = dokumen
+        root.right = media
+
+        dokumen.left = TreeNode(2400)
+        dokumen.right = TreeNode(600)
+        media.left = TreeNode(15000)
+
+        self.assertEqual(calculate_total_size(root), 18000)
+
+
+if __name__ == '__main__':
+    unittest.main()
