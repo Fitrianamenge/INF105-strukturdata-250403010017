@@ -1,5 +1,5 @@
-
-
+## Dokumentasi tugas 1
+![Hasil Tugas 1](screenshot/hasil_tugas_1.png)
 
 ## Jawaban: Analisis 1
 
