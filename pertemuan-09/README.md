@@ -55,4 +55,4 @@ Post-Order: ['B', 'A']
 
 Walaupun bentuk kedua pohon berbeda, urutan Pre-Order dan Post-Order tetap sama.
 
-![Hasil Unit Testing Tugas 4](screenshot/hasil_unittest.png)
+![Hasil Unit Testing Tugas 4](screenshot/Hasil%20Unit%20Testing%20Tugas%204.png)
