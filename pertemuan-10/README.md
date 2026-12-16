@@ -7,6 +7,15 @@ NIM: 250403010017
 Kelas: B
 
 
+
+## Diagram Binary Search Tree (BST) – Hasil Insert Data
+
+          50
+         /  \
+        30   70
+       / \   / \
+      20 40 60 80
+      
 ## Dokumentasi Screenshot
 
 ### 1. Output Insert dan Search BST
