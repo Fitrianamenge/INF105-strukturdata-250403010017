@@ -43,42 +43,47 @@ In-Order Predecessor adalah node dengan nilai terbesar pada subtree kiri dari su
 Penggunaan Successor atau Predecessor dapat menjaga validitas Binary Search Tree (BST) karena keduanya memenuhi aturan BST. Successor merupakan nilai terkecil pada subtree kanan, sedangkan Predecessor merupakan nilai terbesar pada subtree kiri. Dengan demikian, penggantian node tidak merusak aturan BST, yaitu nilai di sebelah kiri harus lebih kecil dan nilai di sebelah kanan harus lebih besar daripada node induk.
 
 
-## Diagram AVL Tree Sebelum dan Sesudah Rotasi
 
-1. SEBELUM ROTASI KIRI (RR)
+### Rotasi LL (Right Rotation)
 
-    10
-      \
-       20
-         \
-          30
+**Sebelum rotasi:**
 
-          |
-          v
+```text
+      30
+     /
+    20
+   /
+  10
+```
 
-2. SETELAH ROTASI KIRI
+**Sesudah rotasi:**
 
-       20
-      /  \
-     10   30
-
-
-3. SEBELUM ROTASI KANAN (LL)
-
-       30
-      /
+```text
      20
-    /
-   10
+    /  \
+   10   30
+```
 
-          |
-          v
+### Rotasi RR (Left Rotation)
 
-4. SETELAH ROTASI KANAN
+**Sebelum rotasi:**
 
-       20
-      /  \
-     10   30
+```text
+10
+  \
+   20
+     \
+      30
+```
+
+**Sesudah rotasi:**
+
+```text
+     20
+    /  \
+   10   30
+```
+
 
 
 ### Screenshot Hasil Tugas 3
