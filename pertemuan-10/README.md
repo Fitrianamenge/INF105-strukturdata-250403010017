@@ -99,3 +99,8 @@ Struktur data Red-Black Tree digunakan pada `std::map` di C++ dan `TreeMap` di J
 AVL Tree memiliki keseimbangan yang lebih ketat sehingga proses pencarian dapat lebih cepat. Namun, ketika terjadi penambahan atau penghapusan data, AVL Tree dapat membutuhkan lebih banyak proses rotasi untuk menjaga keseimbangannya.
 
 Red-Black Tree memiliki aturan keseimbangan yang lebih fleksibel sehingga proses insert dan delete umumnya lebih efisien. Oleh karena itu, Red-Black Tree lebih sering digunakan untuk penyimpanan data berbentuk key-value yang membutuhkan operasi pencarian, penambahan, dan penghapusan secara konsisten.
+
+
+### Screenshot Hasil Pengujian tugas 4
+
+![Output Unit Testing](screenshot/04_output_unittest.png)
