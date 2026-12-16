@@ -15,7 +15,7 @@ Kelas: B
         30   70
        / \   / \
       20 40 60 80
-      
+
 ## Dokumentasi Screenshot
 
 ### 1. Output Insert dan Search BST
@@ -41,3 +41,56 @@ Oleh karena itu, meskipun data dimasukkan dengan urutan yang berbeda-beda, hasil
 In-Order Predecessor adalah node dengan nilai terbesar pada subtree kiri dari suatu node. Cara menemukannya adalah dengan bergerak ke subtree kiri, kemudian terus ke kanan hingga tidak ditemukan anak kanan lagi.
 
 Penggunaan Successor atau Predecessor dapat menjaga validitas Binary Search Tree (BST) karena keduanya memenuhi aturan BST. Successor merupakan nilai terkecil pada subtree kanan, sedangkan Predecessor merupakan nilai terbesar pada subtree kiri. Dengan demikian, penggantian node tidak merusak aturan BST, yaitu nilai di sebelah kiri harus lebih kecil dan nilai di sebelah kanan harus lebih besar daripada node induk.
+
+
+## Diagram AVL Tree Sebelum dan Sesudah Rotasi
+
+1. SEBELUM ROTASI KIRI (RR)
+
+    10
+      \
+       20
+         \
+          30
+
+          |
+          v
+
+2. SETELAH ROTASI KIRI
+
+       20
+      /  \
+     10   30
+
+
+3. SEBELUM ROTASI KANAN (LL)
+
+       30
+      /
+     20
+    /
+   10
+
+          |
+          v
+
+4. SETELAH ROTASI KANAN
+
+       20
+      /  \
+     10   30
+
+
+### Screenshot Hasil Tugas 3
+
+![Output Height dan Rotation](screenshot/03_output_height_rotation.png)
+
+
+
+ ### Analisis 3
+
+Struktur data Red-Black Tree digunakan pada `std::map` di C++ dan `TreeMap` di Java karena memiliki keseimbangan pohon yang lebih fleksibel dibandingkan AVL Tree.
+
+AVL Tree memiliki keseimbangan yang lebih ketat sehingga proses pencarian dapat lebih cepat. Namun, ketika terjadi penambahan atau penghapusan data, AVL Tree dapat membutuhkan lebih banyak proses rotasi untuk menjaga keseimbangannya.
+
+Red-Black Tree memiliki aturan keseimbangan yang lebih fleksibel sehingga proses insert dan delete umumnya lebih efisien. Oleh karena itu, Red-Black Tree lebih sering digunakan untuk penyimpanan data berbentuk key-value yang membutuhkan operasi pencarian, penambahan, dan penghapusan secara konsisten.
