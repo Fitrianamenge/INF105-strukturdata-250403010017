@@ -21,3 +21,14 @@ Operasi `inorder_traversal()` pada Binary Search Tree (BST) selalu menghasilkan 
 Proses In-Order Traversal dilakukan dengan urutan Left – Node – Right (L-N-R), yaitu mengunjungi subtree kiri terlebih dahulu, kemudian simpul induk, dan terakhir subtree kanan. Dengan mengikuti urutan tersebut, setiap nilai akan dikunjungi secara berurutan dari yang terkecil hingga terbesar.
 
 Oleh karena itu, meskipun data dimasukkan dengan urutan yang berbeda-beda, hasil `inorder_traversal()` tetap terurut secara ascending selama struktur BST memenuhi aturan pengurutannya.
+
+
+## Dokumentasi Screenshot
+![Output Delete BST](screenshot/02_output_delete.png)
+
+
+### Analisis 2
+
+In-Order Predecessor adalah node dengan nilai terbesar pada subtree kiri dari suatu node. Cara menemukannya adalah dengan bergerak ke subtree kiri, kemudian terus ke kanan hingga tidak ditemukan anak kanan lagi.
+
+Penggunaan Successor atau Predecessor dapat menjaga validitas Binary Search Tree (BST) karena keduanya memenuhi aturan BST. Successor merupakan nilai terkecil pada subtree kanan, sedangkan Predecessor merupakan nilai terbesar pada subtree kiri. Dengan demikian, penggantian node tidak merusak aturan BST, yaitu nilai di sebelah kiri harus lebih kecil dan nilai di sebelah kanan harus lebih besar daripada node induk.
