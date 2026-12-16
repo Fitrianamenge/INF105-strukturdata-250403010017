@@ -7,7 +7,11 @@ NIM: 250403010017
 Kelas: B
 
 
+## Dokumentasi Screenshot
 
+### 1. Output Insert dan Search BST
+
+![Output Insert dan Search BST](screenshot/01_output_insert_search.png)
 
 
 ### Analisis 1
